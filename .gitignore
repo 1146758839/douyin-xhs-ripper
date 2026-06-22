@@ -1,0 +1,22 @@
+# 凭证（绝不上传）
+.env
+
+# 第三方下载器（由 setup.sh 克隆，不进 repo）
+XHS-Downloader/
+TikTokDownloader/
+
+# 产物 / 缓存
+downloads/
+__pycache__/
+*.pyc
+.venv/
+
+# 媒体文件
+*.mp4
+*.mp3
+*.m4a
+*.wav
+*.aiff
+
+# 系统
+.DS_Store
